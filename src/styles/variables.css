@@ -1,0 +1,155 @@
+/* variables.css */
+
+:root {
+  /* Default to Blue Dark */
+  --bg-primary: #050505;
+  --bg-secondary: #0a0a0a;
+  --bg-card: #111111;
+  
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --text-muted: #555555;
+
+  --border-color: #222222;
+  --border-accent: rgba(0, 100, 255, 0.3);
+
+  --accent-base: #0044cc;
+  --accent-gradient: linear-gradient(135deg, #001a4d 0%, #0044cc 50%, #66a3ff 100%);
+  --accent-glow: 0 0 15px rgba(0, 68, 204, 0.5);
+
+  --success: #00cc66;
+  --warning: #ffcc00;
+  --danger: #ff3333;
+
+  --font-family: 'Inter', sans-serif;
+  --transition-speed: 0.3s;
+}
+
+[data-theme="blue-dark"] {
+  --bg-primary: #050507;
+  --bg-secondary: #0b0f19;
+  --bg-card: #111422;
+  
+  --text-primary: #e0e6ed;
+  --text-secondary: #94a3b8;
+
+  --border-color: #1e293b;
+  --border-accent: rgba(59, 130, 246, 0.3);
+
+  --accent-base: #2563eb;
+  /* Deep Blue -> Medium -> Almost White */
+  --accent-gradient: linear-gradient(135deg, #0f172a 0%, #1e40af 40%, #60a5fa 80%, #dbeafe 100%);
+  --accent-glow: 0 0 20px rgba(37, 99, 235, 0.4);
+  
+  --chart-primary: #3b82f6;
+  --chart-secondary: #1d4ed8;
+}
+
+[data-theme="blue-light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff; /* Menu lateral altera para light */
+  --bg-card: #ffffff;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+
+  --border-color: #e2e8f0;
+  --border-accent: rgba(59, 130, 246, 0.4);
+
+  --accent-base: #2563eb;
+  /* Same sophisticated blue gradient but adapted for light mode contrast if needed */
+  --accent-gradient: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #93c5fd 100%);
+  --accent-glow: 0 0 15px rgba(37, 99, 235, 0.25);
+
+  --chart-primary: #2563eb;
+  --chart-secondary: #60a5fa;
+}
+
+[data-theme="pink-dark"] {
+  --bg-primary: #0f0505;
+  --bg-secondary: #1a050a;
+  --bg-card: #220810;
+
+  --text-primary: #ffe4e6;
+  --text-secondary: #fda4af;
+
+  --border-color: #3f0c18;
+  --border-accent: rgba(219, 39, 119, 0.3);
+
+  --accent-base: #db2777;
+  /* Deep Pink -> Elegant -> Light */
+  --accent-gradient: linear-gradient(135deg, #831843 0%, #db2777 50%, #fbcfe8 100%);
+  --accent-glow: 0 0 20px rgba(219, 39, 119, 0.4);
+
+  --chart-primary: #ec4899;
+  --chart-secondary: #be185d;
+}
+
+[data-theme="pink-light"] {
+  --bg-primary: #fff1f2;
+  --bg-secondary: #fff0f5; /* Menu lateral light */
+  --bg-card: #ffffff;
+
+  --text-primary: #881337;
+  --text-secondary: #be123c; /* Darker pink for secondary text */
+
+  --border-color: #fce7f3;
+  --border-accent: rgba(219, 39, 119, 0.4);
+
+  --accent-base: #db2777;
+  --accent-gradient: linear-gradient(135deg, #9d174d 0%, #db2777 50%, #f9a8d4 100%);
+  --accent-glow: 0 0 15px rgba(219, 39, 119, 0.25);
+
+  --chart-primary: #db2777;
+  --chart-secondary: #f472b6;
+}
+
+/* Global Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+  overflow-x: hidden;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
